@@ -4,3 +4,6 @@
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# 타일 미리보기 이미지 (tools/make_basic_tiles.py가 생성)
+tools/preview/
