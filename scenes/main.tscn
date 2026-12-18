@@ -66,20 +66,20 @@ color = Color(0.15, 0.18, 0.3, 1)
 
 [node name="Lights" type="Node2D" parent="."]
 
-[node name="WarmLight1" type="PointLight2D" parent="Lights"]
+[node name="WarmLight1" type="PointLight2D" parent="Lights" groups=["shadow_lights"]]
 position = Vector2(100, 80)
 color = Color(1, 0.82, 0.55, 1)
 energy = 1.15
 texture = SubResource("GradientTexture2D_light")
 texture_scale = 0.75
 
-[node name="WarmLight2" type="PointLight2D" parent="Lights"]
+[node name="WarmLight2" type="PointLight2D" parent="Lights" groups=["shadow_lights"]]
 position = Vector2(-96, -80)
 color = Color(1, 0.8, 0.52, 1)
 texture = SubResource("GradientTexture2D_light")
 texture_scale = 0.65
 
-[node name="PondLight" type="PointLight2D" parent="Lights"]
+[node name="PondLight" type="PointLight2D" parent="Lights" groups=["shadow_lights"]]
 position = Vector2(-120, 60)
 color = Color(0.75, 0.85, 1, 1)
 energy = 0.6
